@@ -508,7 +508,7 @@ Program.cs
 ├── Configure ToolkitSettings from appsettings.json
 ├── Register all repositories, services, EthereumClientManager, RpcRateLimiter
 ├── AddMcpServer() with WithStdioServerTransport()
-│   └── Register 27 tool classes (137 tools total)
+│   └── Register 27 tool classes (138 tools total)
 ├── Build host
 ├── DatabaseInitializer.InitializeAsync()
 ├── NetworkSeeder.SeedDefaultNetworksAsync()

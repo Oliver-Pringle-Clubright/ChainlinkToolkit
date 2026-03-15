@@ -6,7 +6,7 @@ A .NET 8.0 desktop application and MCP server for managing Chainlink oracle serv
 
 - **Automate Chainlink Setup** - Create subscriptions, compile and deploy consumer contracts, register consumers, and fund subscriptions in a single pipeline (`deploy_and_register`)
 - **Multi-Chain Management** - Monitor and manage VRF, Functions, Automation, CCIP, and Price Feed services across 14 pre-configured networks
-- **AI-Powered via MCP** - 137 tools exposed via Model Context Protocol for use with Claude Code or any MCP-compatible client
+- **AI-Powered via MCP** - 138 tools exposed via Model Context Protocol for use with Claude Code or any MCP-compatible client
 - **WinForms Dashboard** - Cross-chain overview, sortable grids, filter panels, and interactive project setup wizard
 
 ## Architecture
@@ -17,7 +17,7 @@ src/
   ChainlinkToolkit.Core/          # 21 service interfaces, models, configuration
   ChainlinkToolkit.Data/          # SQL repositories, schema initializer, network seeder
   ChainlinkToolkit.Blockchain/    # Nethereum services, ABI definitions, rate limiter
-  ChainlinkToolkit.Mcp/           # 137 MCP tools across 27 tool classes
+  ChainlinkToolkit.Mcp/           # 138 MCP tools across 27 tool classes
   ChainlinkToolkit.App/           # WinForms entry point + embedded MCP server
   ChainlinkToolkit.McpHost/       # Standalone MCP server (console app)
 tests/
@@ -103,7 +103,7 @@ Or use the App's built-in MCP mode:
 | BSC | 56 | Mainnet | VRF, Automation, CCIP, Price Feeds |
 | BSC Testnet | 97 | Testnet | VRF, Price Feeds |
 
-## MCP Tools (137 total)
+## MCP Tools (138 total)
 
 ### Core Chainlink Services
 
@@ -147,7 +147,7 @@ Or use the App's built-in MCP mode:
 | Tool Class | Tools | Description |
 |------------|-------|-------------|
 | WalletTools | 8 | Create, import, list, balance queries, send transactions |
-| NetworkTools | 4 | Network status, gas prices, chain listing |
+| NetworkTools | 5 | Network status, gas prices, chain listing, add/update networks |
 | ConfigTools | 4 | App configuration, readiness checks |
 
 ### Data Management

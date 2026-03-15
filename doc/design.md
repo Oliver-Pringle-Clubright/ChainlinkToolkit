@@ -19,7 +19,7 @@ The toolkit's primary purpose is to maintain all Chainlink VRF and Functions sub
 │  ChainlinkToolkit.McpHost (Standalone MCP Server)       │
 │  - Dedicated console app for AI-agent integration       │
 │  - stdio JSON-RPC transport                             │
-│  - 137 MCP tools across 27 tool classes                 │
+│  - 138 MCP tools across 27 tool classes                 │
 ├─────────────────────────────────────────────────────────┤
 │  ChainlinkToolkit.Mcp (AI tool exposure)                │
 │  - MCP tool definitions for remote invocation           │
@@ -384,7 +384,7 @@ The application supports three execution modes:
 `ChainlinkToolkit.McpHost` is a separate executable console application that:
 - Uses `Microsoft.Extensions.Hosting` with `WithStdioServerTransport()` from the `ModelContextProtocol` SDK (v1.1.0)
 - Advertises as `chainlink-toolkit` v1.0.0 with `Tools.ListChanged` capability
-- Registers 27 tool classes exposing 137 MCP tools
+- Registers 27 tool classes exposing 138 MCP tools
 - Logs warnings and errors to stderr (does not interfere with JSON-RPC on stdout)
 - Initializes the database, seeds networks, hydrates settings and app config (DefaultNetwork, ProjectScanRoot), and marks the toolkit as ready before accepting requests
 
@@ -392,7 +392,7 @@ The application supports three execution modes:
 
 | Tool Class | Count | Domain |
 |---|---|---|
-| NetworkTools | 4 | Chain status, gas prices |
+| NetworkTools | 5 | Chain status, gas prices, add/update networks |
 | WalletTools | 8 | Wallet CRUD, balance queries, transactions |
 | PriceFeedTools | 5 | Oracle price reads, history |
 | VrfTools | 10 | VRF subscription CRUD, consumer management, randomness requests |

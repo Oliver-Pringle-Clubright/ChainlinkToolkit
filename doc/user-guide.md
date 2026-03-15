@@ -79,6 +79,20 @@ Each network entry includes:
 
 Default networks are seeded on first startup with public RPC endpoints. For production use, replace these with your own RPC provider (Infura, Alchemy, etc.) for better reliability and speed. Click **Add Network** to configure additional chains or **Refresh** to reload.
 
+Networks can also be added via the `add_network` MCP tool, which persists to the database and makes the network available immediately without restarting:
+
+```
+add_network(
+  name: "BSC",
+  chainId: 56,
+  rpcUrl: "https://bsc-dataseed.bnbchain.org",
+  nativeCurrencySymbol: "BNB",
+  linkTokenAddress: "0x404460C6A5EdE2D891e8297795264fDe62ADBB75",
+  vrfCoordinatorAddress: "0xd691f04bc0C9a24Edb78af9E005Cf85768F694C9",
+  priceFeedsJson: "{\"BNB/USD\":\"0x0567F2323251f0Aab15c8dFb1967E4e8A7D42aeE\"}"
+)
+```
+
 ---
 
 ## Wallets
