@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ChainlinkToolkit.App</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="ModelContextProtocol" Version="1.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ChainlinkToolkit.Core\ChainlinkToolkit.Core.csproj" />
+    <ProjectReference Include="..\ChainlinkToolkit.Data\ChainlinkToolkit.Data.csproj" />
+    <ProjectReference Include="..\ChainlinkToolkit.Blockchain\ChainlinkToolkit.Blockchain.csproj" />
+    <ProjectReference Include="..\ChainlinkToolkit.Mcp\ChainlinkToolkit.Mcp.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
